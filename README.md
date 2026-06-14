@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/PoisonOps/pageautopsy/main/assets/header.svg" width="100%" alt="PageAutopsy"/>
+<img src="https://raw.githubusercontent.com/PoisonOps/pageautopsy/master/assets/header.svg" width="100%" alt="PageAutopsy"/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=800&color=FF4D00&center=true&vCenter=true&width=700&lines=Brutal+AI+audit+of+any+landing+page.;Free.+No+signup.+20+seconds.;Gemini+2.0+Flash+%2B+Groq+fallback.;Score%2C+roast%2C+exact+rewrites." alt="Typing"/>
