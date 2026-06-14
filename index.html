@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageAutopsy — We'll dissect your landing page. Brutally.</title>
+  <meta name="description" content="AI-powered landing page audit. Get a brutal, honest breakdown of what's killing your conversions — and exactly how to fix it. Free. 20 seconds.">
+  <meta property="og:title" content="PageAutopsy">
+  <meta property="og:description" content="We'll dissect your landing page. Brutally.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-brand">
+      <span class="brand-skull">☠</span>
+      <span class="brand-name">PageAutopsy</span>
+    </div>
+    <a
+      href="https://wa.me/917080442040?text=Hi%20Sahil%2C%20I%20saw%20PageAutopsy%20and%20want%20to%20discuss%20my%20landing%20page."
+      target="_blank"
+      rel="noopener"
+      class="nav-built-by"
+    >Built by Sahil ↗</a>
+  </nav>
+
+  <!-- ════════════════════════════════════════════
+       STATE 1 — INPUT
+  ═══════════════════════════════════════════════ -->
+  <main id="state-input" class="state active">
+
+    <div class="input-wrap">
+
+      <div class="input-hero">
+        <p class="eyebrow">AI-POWERED LANDING PAGE AUDIT · FREE</p>
+        <h1 class="hero-headline">
+          We will dissect<br>
+          your landing page.<br>
+          <em class="accent">Brutally.</em>
+        </h1>
+        <p class="hero-sub">
+          Paste your URL. Get a brutal, honest breakdown of what's killing
+          your conversions — and exactly how to fix it. Takes 20 seconds.
+        </p>
+      </div>
+
+      <div class="input-form">
+        <div class="url-field-wrap" id="url-field-wrap">
+          <span class="url-prefix">🔗</span>
+          <input
+            type="url"
+            id="url-input"
+            class="url-input"
+            placeholder="https://yoursite.com"
+            autocomplete="off"
+            spellcheck="false"
+          >
+        </div>
+        <div class="url-error" id="url-error"></div>
+        <button class="btn-roast" id="btn-roast">
+          <span>☠</span>
+          Run Autopsy
+        </button>
+      </div>
+
+      <div class="preview-cards">
+        <div class="preview-card">
+          <div class="pc-icon">✏</div>
+          <div class="pc-label">Headline</div>
+          <div class="pc-sub">Is it specific enough?</div>
+        </div>
+        <div class="preview-card">
+          <div class="pc-icon">→</div>
+          <div class="pc-label">CTA Strength</div>
+          <div class="pc-sub">Does it compel action?</div>
+        </div>
+        <div class="preview-card">
+          <div class="pc-icon">🛡</div>
+          <div class="pc-label">Trust Signals</div>
+          <div class="pc-sub">Why should they believe you?</div>
+        </div>
+        <div class="preview-card">
+          <div class="pc-icon">◎</div>
+          <div class="pc-label">Clarity</div>
+          <div class="pc-sub">5-second value test</div>
+        </div>
+      </div>
+
+      <p class="proof-line">
+        <span class="live-dot"></span>
+        Free · No signup required · Results in ~20 seconds
+      </p>
+
+    </div>
+  </main>
+
+  <!-- ════════════════════════════════════════════
+       STATE 2 — LOADING
+  ═══════════════════════════════════════════════ -->
+  <main id="state-loading" class="state">
+    <div class="loading-wrap">
+
+      <p class="loading-title" id="loading-title">Scanning your page...</p>
+
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <p class="progress-pct" id="progress-pct">0%</p>
+
+      <ul class="loading-steps" id="loading-steps">
+        <li class="step" id="step-1">
+          <span class="step-icon">·</span>
+          <span class="step-label">Fetching page...</span>
+        </li>
+        <li class="step" id="step-2">
+          <span class="step-icon">·</span>
+          <span class="step-label">Extracting copy &amp; structure...</span>
+        </li>
+        <li class="step" id="step-3">
+          <span class="step-icon">·</span>
+          <span class="step-label">Consulting the AI...</span>
+        </li>
+        <li class="step" id="step-4">
+          <span class="step-icon">·</span>
+          <span class="step-label">Building your autopsy report...</span>
+        </li>
+      </ul>
+
+      <div class="teaser-box">
+        <span class="teaser-label">EARLY READ</span>
+        <span class="teaser-text" id="teaser-text">Analysing conversion signals...</span>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ════════════════════════════════════════════
+       STATE 3 — RESULTS
+  ═══════════════════════════════════════════════ -->
+  <main id="state-results" class="state">
+
+    <div class="results-topbar">
+      <div class="results-topbar-inner">
+        <span class="results-url-label" id="results-url-label"></span>
+        <div class="results-actions">
+          <button class="btn-action" id="btn-share">Share results</button>
+          <button class="btn-action" id="btn-new">↩ New autopsy</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-body">
+
+      <!-- Big score -->
+      <div class="score-hero">
+        <div class="score-display">
+          <span class="score-number" id="score-number">0</span>
+          <span class="score-denom">/100</span>
+        </div>
+        <p class="score-verdict" id="score-verdict"></p>
+        <p class="score-tagline" id="score-tagline"></p>
+      </div>
+
+      <!-- Section cards -->
+      <div class="roast-cards" id="roast-cards"></div>
+
+      <!-- Conversion estimate -->
+      <div class="conv-panel" id="conv-panel" style="display:none">
+        <div class="conv-item conv-current">
+          <p class="conv-label">Estimated current CR</p>
+          <p class="conv-value" id="conv-current">—</p>
+        </div>
+        <div class="conv-arrow">→</div>
+        <div class="conv-item conv-potential">
+          <p class="conv-label">Potential after fixes</p>
+          <p class="conv-value" id="conv-potential">—</p>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="results-cta">
+        <p class="results-cta-headline">Want this fixed in 7 days?</p>
+        <p class="results-cta-sub">Full-stack developer. Ships fast. Knows what converts.</p>
+        <a
+          href="https://wa.me/917080442040?text=Hi%20Sahil%2C%20PageAutopsy%20roasted%20my%20landing%20page%20and%20I%20want%20to%20fix%20it."
+          target="_blank"
+          rel="noopener"
+          class="btn-wa"
+        >WhatsApp Sahil →</a>
+        <p class="results-cta-note">
+          Built by Sahil Solankey ·
+          <a href="https://sahilsolankey.vercel.app" target="_blank" rel="noopener">Portfolio ↗</a>
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
