@@ -5,10 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PageAutopsy — We'll dissect your landing page. Brutally.</title>
   <meta name="description" content="AI-powered landing page audit. Get a brutal, honest breakdown of what's killing your conversions — and exactly how to fix it. Free. 20 seconds.">
-  <meta property="og:title" content="PageAutopsy">
-  <meta property="og:description" content="We'll dissect your landing page. Brutally.">
+  <meta property="og:title" content="PageAutopsy ☠">
+  <meta property="og:description" content="We'll dissect your landing page. Brutally. Free AI audit — scores, roasts, and exact rewrites in 20 seconds.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://pageautopsy.vercel.app/assets/og-image.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PageAutopsy ☠">
+  <meta name="twitter:description" content="We'll dissect your landing page. Brutally.">
+  <meta name="twitter:image" content="https://pageautopsy.vercel.app/assets/og-image.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +42,6 @@
        STATE 1 — INPUT
   ═══════════════════════════════════════════════ -->
   <main id="state-input" class="state active">
-
     <div class="input-wrap">
 
       <div class="input-hero">
@@ -50,6 +55,12 @@
           Paste your URL. Get a brutal, honest breakdown of what's killing
           your conversions — and exactly how to fix it. Takes 20 seconds.
         </p>
+      </div>
+
+      <!-- Counter -->
+      <div class="pages-counter">
+        <span class="counter-num" id="counter-num">0</span>
+        <span class="counter-label">pages roasted and counting</span>
       </div>
 
       <div class="input-form">
@@ -69,6 +80,17 @@
           <span>☠</span>
           Run Autopsy
         </button>
+      </div>
+
+      <!-- Example URLs -->
+      <div class="examples-wrap">
+        <span class="examples-label">Try an example →</span>
+        <div class="example-pills">
+          <button class="example-pill" data-url="https://basecamp.com">Basecamp</button>
+          <button class="example-pill" data-url="https://monday.com">Monday.com</button>
+          <button class="example-pill" data-url="https://notion.so">Notion</button>
+          <button class="example-pill" data-url="https://www.godaddy.com">GoDaddy</button>
+        </div>
       </div>
 
       <div class="preview-cards">
@@ -151,19 +173,29 @@
       <div class="results-topbar-inner">
         <span class="results-url-label" id="results-url-label"></span>
         <div class="results-actions">
-          <button class="btn-action" id="btn-share">Share results</button>
-          <button class="btn-action" id="btn-new">↩ New autopsy</button>
+          <button class="btn-action btn-tweet" id="btn-tweet">𝕏 Tweet score</button>
+          <button class="btn-action" id="btn-share">Share</button>
+          <button class="btn-action" id="btn-new">↩ New</button>
         </div>
       </div>
     </div>
 
     <div class="results-body">
 
-      <!-- Big score -->
+      <!-- Score ring -->
       <div class="score-hero">
-        <div class="score-display">
-          <span class="score-number" id="score-number">0</span>
-          <span class="score-denom">/100</span>
+        <div class="ring-wrap">
+          <svg class="score-ring" viewBox="0 0 200 200" fill="none">
+            <circle class="ring-track" cx="100" cy="100" r="82"/>
+            <circle class="ring-fill" id="ring-fill" cx="100" cy="100" r="82"
+              stroke-dasharray="515.22"
+              stroke-dashoffset="515.22"
+              transform="rotate(-90 100 100)"/>
+          </svg>
+          <div class="ring-inner">
+            <span class="score-number" id="score-number">0</span>
+            <span class="score-denom">/100</span>
+          </div>
         </div>
         <p class="score-verdict" id="score-verdict"></p>
         <p class="score-tagline" id="score-tagline"></p>

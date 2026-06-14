@@ -1,0 +1,67 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08080A"/>
+      <stop offset="100%" stop-color="#0D0D12"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="30%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FF4D00" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FF4D00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Left accent line -->
+  <rect x="0" y="0" width="4" height="630" fill="#FF4D00"/>
+
+  <!-- Grid lines (subtle) -->
+  <line x1="0" y1="210" x2="1200" y2="210" stroke="#1C1C22" stroke-width="1"/>
+  <line x1="0" y1="420" x2="1200" y2="420" stroke="#1C1C22" stroke-width="1"/>
+  <line x1="400" y1="0" x2="400" y2="630" stroke="#1C1C22" stroke-width="1"/>
+  <line x1="800" y1="0" x2="800" y2="630" stroke="#1C1C22" stroke-width="1"/>
+
+  <!-- Skull + Brand -->
+  <text x="80" y="160" font-family="serif" font-size="72" fill="#FF4D00">☠</text>
+  <text x="80" y="230" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#F2EFE8" letter-spacing="-1">PageAutopsy</text>
+
+  <!-- Tagline -->
+  <text x="80" y="310" font-family="Georgia, serif" font-size="34" fill="#F2EFE8" font-style="italic">We will dissect your landing page.</text>
+  <text x="80" y="360" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#FF4D00" font-style="italic">Brutally.</text>
+
+  <!-- Sub -->
+  <text x="80" y="430" font-family="Courier New, monospace" font-size="18" fill="#6B6B78" letter-spacing="0.05em">AI-POWERED · FREE · 20 SECONDS</text>
+
+  <!-- Right panel -->
+  <rect x="820" y="80" width="300" height="470" rx="12" fill="#101014" stroke="#1C1C22" stroke-width="1"/>
+
+  <!-- Score preview -->
+  <text x="970" y="220" font-family="Georgia, serif" font-size="100" font-weight="700" fill="#EF4444" text-anchor="middle">38</text>
+  <text x="970" y="258" font-family="Courier New, monospace" font-size="16" fill="#6B6B78" text-anchor="middle">/100 · NEEDS WORK</text>
+
+  <!-- Divider -->
+  <line x1="840" y1="290" x2="1100" y2="290" stroke="#1C1C22" stroke-width="1"/>
+
+  <!-- Mini score bars -->
+  <text x="850" y="325" font-family="Courier New, monospace" font-size="13" fill="#6B6B78">HEADLINE</text>
+  <rect x="850" y="335" width="220" height="3" rx="2" fill="#1C1C22"/>
+  <rect x="850" y="335" width="132" height="3" rx="2" fill="#F59E0B"/>
+
+  <text x="850" y="368" font-family="Courier New, monospace" font-size="13" fill="#6B6B78">CTA STRENGTH</text>
+  <rect x="850" y="378" width="220" height="3" rx="2" fill="#1C1C22"/>
+  <rect x="850" y="378" width="66" height="3" rx="2" fill="#EF4444"/>
+
+  <text x="850" y="411" font-family="Courier New, monospace" font-size="13" fill="#6B6B78">TRUST SIGNALS</text>
+  <rect x="850" y="421" width="220" height="3" rx="2" fill="#1C1C22"/>
+  <rect x="850" y="421" width="88" height="3" rx="2" fill="#EF4444"/>
+
+  <text x="850" y="454" font-family="Courier New, monospace" font-size="13" fill="#6B6B78">BODY COPY</text>
+  <rect x="850" y="464" width="220" height="3" rx="2" fill="#1C1C22"/>
+  <rect x="850" y="464" width="154" height="3" rx="2" fill="#F59E0B"/>
+
+  <!-- Bottom tag -->
+  <text x="80" y="575" font-family="Courier New, monospace" font-size="16" fill="#3A3A44">pageautopsy.vercel.app</text>
+  <text x="80" y="600" font-family="Courier New, monospace" font-size="14" fill="#FF4D00">Built by Sahil Solankey</text>
+</svg>
