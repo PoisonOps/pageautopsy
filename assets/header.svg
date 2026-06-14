@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08080A"/>
+      <stop offset="100%" stop-color="#0D0A0F"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="22%" cy="55%" r="52%">
+      <stop offset="0%" stop-color="#FF4D00" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FF4D00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="80%" cy="22%" r="32%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="white" stop-opacity="0"/>
+      <stop offset="50%"  stop-color="white" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Score ring clip -->
+    <clipPath id="ringClip"><rect x="820" y="40" width="70" height="160"/></clipPath>
+    <style>
+      @keyframes sweep { 0%{transform:translateX(-900px)} 100%{transform:translateX(1800px)} }
+      @keyframes up    { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+      @keyframes glow  { 0%,100%{filter:drop-shadow(0 0 4px rgba(255,77,0,.35))} 50%{filter:drop-shadow(0 0 20px rgba(255,77,0,.75))} }
+      @keyframes pop   { from{opacity:0;transform:scale(.8)} to{opacity:1;transform:scale(1)} }
+      @keyframes ringFill { from{stroke-dashoffset:326} to{stroke-dashoffset:100} }
+      @keyframes blink { 0%,100%{opacity:.35} 50%{opacity:1} }
+      @keyframes ring  { 0%{r:5;opacity:.9} 100%{r:16;opacity:0} }
+      .sweep  { animation:sweep 6.5s linear infinite; }
+      .name   { animation:up .65s ease-out .1s both, glow 5s ease-in-out .8s infinite; }
+      .sub    { animation:up .65s ease-out .25s both; }
+      .badge  { animation:up .65s ease-out 0s both; }
+      .stat   { animation:pop .5s cubic-bezier(.34,1.56,.64,1) .3s both; }
+      .tag    { animation:up .65s ease-out .4s both; }
+      .sfill  { animation:ringFill 1.8s ease-out .8s both; }
+      .dot    { animation:blink 2s ease-in-out infinite; }
+      .dring  { animation:ring  2s ease-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="900" height="210" fill="url(#bg)"/>
+  <rect width="900" height="210" fill="url(#glowOrange)"/>
+  <rect width="900" height="210" fill="url(#glowRed)"/>
+  <rect class="sweep" x="-900" y="0" width="900" height="210" fill="url(#scan)"/>
+
+  <!-- Left accent -->
+  <rect x="0" y="0" width="4" height="210" fill="#FF4D00" opacity=".8"/>
+  <rect x="0" y="0"   width="900" height="1" fill="#1C1C22"/>
+  <rect x="0" y="209" width="900" height="1" fill="#1C1C22"/>
+  <line x1="800" y1="48" x2="800" y2="170" stroke="#1C1C22" stroke-width="1"/>
+
+  <!-- Free badge -->
+  <circle class="dring" cx="52" cy="52" r="5" fill="none" stroke="#FF4D00" stroke-width="1.2" opacity="0"/>
+  <circle class="dot"  cx="52" cy="52" r="4" fill="#FF4D00"/>
+  <text class="badge" x="66" y="57" font-family="Courier New,monospace" font-size="10" fill="#FF4D00" letter-spacing=".2em">FREE · NO SIGNUP · 20 SECONDS</text>
+
+  <!-- Name -->
+  <text class="name" x="36" y="130" font-family="Georgia,'Times New Roman',serif" font-size="56" font-weight="700" fill="#F2EFE8" letter-spacing="-2">☠ PageAutopsy</text>
+
+  <!-- Subtitle -->
+  <text class="sub" x="40" y="158" font-family="Courier New,monospace" font-size="12" fill="#6B6B78" letter-spacing=".10em">AI-POWERED LANDING PAGE AUDIT  ·  GEMINI + GROQ FALLBACK</text>
+
+  <!-- Provider chain tags -->
+  <rect class="tag" x="40" y="170" width="130" height="22" rx="4" fill="rgba(66,133,244,.1)" stroke="#4285F4" stroke-width=".8" stroke-opacity=".5"/>
+  <text class="tag" x="105" y="185" font-family="Courier New,monospace" font-size="9.5" fill="#4285F4" text-anchor="middle" letter-spacing=".1em">GEMINI 2.0 FLASH</text>
+
+  <text class="tag" x="182" y="185" font-family="Courier New,monospace" font-size="10" fill="#6B6B78">→</text>
+
+  <rect class="tag" x="196" y="170" width="100" height="22" rx="4" fill="rgba(245,83,54,.1)" stroke="#F55336" stroke-width=".8" stroke-opacity=".5"/>
+  <text class="tag" x="246" y="185" font-family="Courier New,monospace" font-size="9.5" fill="#F55336" text-anchor="middle" letter-spacing=".1em">GROQ LLAMA</text>
+
+  <!-- Score ring (right) -->
+  <g clip-path="url(#ringClip)">
+    <circle cx="855" cy="115" r="52" fill="none" stroke="#1C1C22" stroke-width="7"/>
+    <circle class="sfill" cx="855" cy="115" r="52" fill="none" stroke="#FF4D00" stroke-width="7"
+      stroke-linecap="round" stroke-dasharray="326" stroke-dashoffset="326"
+      transform="rotate(-90 855 115)"/>
+  </g>
+  <text class="stat" x="855" y="121" font-family="Georgia,serif" font-size="30" font-weight="700" fill="#F2EFE8" text-anchor="middle">64</text>
+  <text class="stat" x="855" y="137" font-family="Courier New,monospace" font-size="8.5" fill="#6B6B78" text-anchor="middle" letter-spacing=".1em">/100</text>
+</svg>
